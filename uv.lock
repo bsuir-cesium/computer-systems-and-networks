@@ -7,6 +7,7 @@ members = [
     "csan-labs",
     "lab1",
     "lab2",
+    "lab3",
 ]
 
 [[package]]
@@ -37,6 +38,11 @@ source = { virtual = "lab1" }
 name = "lab2"
 version = "0.1.0"
 source = { virtual = "lab2" }
+
+[[package]]
+name = "lab3"
+version = "0.1.0"
+source = { virtual = "lab3" }
 
 [[package]]
 name = "librt"
