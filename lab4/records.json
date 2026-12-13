@@ -1,0 +1,5 @@
+{
+  "records": [
+    { "name": "placebrain.test", "type": "A", "value": "172.20.10.6",  "ttl": 300 }
+  ]
+}
