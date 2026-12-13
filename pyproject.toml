@@ -1,5 +1,5 @@
 [project]
-name = "csan-labs"
+name = "computer-systems-and-networks"
 version = "0.0.0"
 requires-python = ">=3.14"
 
@@ -7,7 +7,7 @@ requires-python = ">=3.14"
 dev = ["ruff", "mypy"]
 
 [tool.uv.workspace]
-members = ["lab*"]
+members = ["labs/lab-01", "labs/lab-02", "labs/lab-03"]
 
 [tool.ruff]
 line-length = 100

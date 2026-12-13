@@ -24,7 +24,7 @@
 ## Запуск
 
 ```bash
-cd lab4
+cd labs/lab-04
 go build -o lab4-dns .
 
 # Привилегированный порт 53 требует sudo
@@ -89,7 +89,7 @@ go test ./...
 ## Структура
 
 ```
-lab4/
+lab-04/
 ├── main.go                       # CLI-флаги, запуск UDP+TCP, graceful shutdown
 ├── records.json                  # пример локальной зоны
 ├── internal/

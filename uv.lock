@@ -4,14 +4,14 @@ requires-python = ">=3.14"
 
 [manifest]
 members = [
-    "csan-labs",
+    "computer-systems-and-networks",
     "lab1",
     "lab2",
     "lab3",
 ]
 
 [[package]]
-name = "csan-labs"
+name = "computer-systems-and-networks"
 version = "0.0.0"
 source = { virtual = "." }
 
@@ -32,17 +32,17 @@ dev = [
 [[package]]
 name = "lab1"
 version = "0.1.0"
-source = { virtual = "lab1" }
+source = { virtual = "labs/lab-01" }
 
 [[package]]
 name = "lab2"
 version = "0.1.0"
-source = { virtual = "lab2" }
+source = { virtual = "labs/lab-02" }
 
 [[package]]
 name = "lab3"
 version = "0.1.0"
-source = { virtual = "lab3" }
+source = { virtual = "labs/lab-03" }
 
 [[package]]
 name = "librt"

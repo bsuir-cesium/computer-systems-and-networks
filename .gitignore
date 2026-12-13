@@ -211,3 +211,6 @@ __marimo__/
 
 # Project specific
 received_files/
+materials/
+/labs/lab-03/storage/
+/labs/lab-04/lab4-dns
